@@ -1,0 +1,23 @@
+                                                   The Jenner System               08:15 Monday, December 28, 2026     1
+
+                                                  The POWER Procedure
+                                             Z Test for Binomial Proportion
+
+                                                Fixed Scenario Elements
+
+                                           Method                       Exact
+                                           Number of Sides                  1
+                                           Null Proportion                0.7
+                                           Nominal Alpha                 0.05
+                                           Binomial Proportion           0.85
+                                           Total Sample Size               65
+                                           Variance Estimate    Null Variance
+
+                                                     Computed Power
+
+                                                 Upper
+                                                  Crit   Actual
+                                                   Val    Alpha   Power
+
+                                                    52   0.0484   0.900
+

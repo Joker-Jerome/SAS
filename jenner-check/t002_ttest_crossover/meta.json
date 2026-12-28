@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ttest_crossover",
+  "source_file": "t_test.sas",
+  "source_blob_sha": "303ff6d6f89c0c391937eab03ab9f413b0b60a4b",
+  "source_commit": "3fbcf3ff0c01474e05d0051bf0b5eefbd883025b",
+  "notes": "Script unchanged; runs as-is (inline datalines or no data); autoexec caps obs at 100."
+}

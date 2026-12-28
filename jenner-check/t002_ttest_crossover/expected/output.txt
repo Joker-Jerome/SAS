@@ -1,0 +1,31 @@
+                                                   The Jenner System               08:15 Monday, December 28, 2026     1
+
+                                                  The TTEST Procedure
+                                             Crossover Variable Information
+
+                                               Period  Response  Treatment
+                                             --------  --------  ---------
+                                                    1  SBP1      drug1    
+                                                    2  SBP2      drug2    
+
+                                                      Statistics                              
+
+                         Sequence  Treatment    Period         N      Mean   Std Dev   Std Err
+                         --------  ---------  --------  --------  --------  --------  --------
+                         1         A                 1         7     172.9   21.4975    8.1253
+                         1         M                 2         7     154.0   18.2939    6.9144
+                         2         M                 1         6     174.7   18.2172    7.4371
+                         2         A                 2         6     171.8   21.1699    8.6426
+
+                                   Effect     Estimate   Std Err  Lower CL  Upper CL
+                                   ---------  --------  --------  --------  --------
+                                   Treatment    8.0119    2.6010    2.2872   13.7366
+                                   Period      10.8452    2.6010    5.1205   16.5700
+
+                           Effect     Method         Variances        DF   t Value  Pr > |t|
+                           ---------  -------------  ---------  --------  --------  --------
+                           Treatment  Pooled         Equal            11      3.08    0.0105
+                           Treatment  Satterthwaite  Unequal      8.7474      2.99    0.0157
+                           Period     Pooled         Equal            11      4.17    0.0016
+                           Period     Satterthwaite  Unequal      8.7474      4.05    0.0031
+
