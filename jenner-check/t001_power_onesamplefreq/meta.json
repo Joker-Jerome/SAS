@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_power_onesamplefreq",
+  "source_file": "power_calculation_v0.sas",
+  "source_blob_sha": "530cf3fdc20debfc23b4bd2cdb48c509ea5435b7",
+  "source_commit": "3fbcf3ff0c01474e05d0051bf0b5eefbd883025b",
+  "notes": "Script unchanged; runs as-is (inline datalines or no data); autoexec caps obs at 100."
+}
